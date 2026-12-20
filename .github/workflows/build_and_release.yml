@@ -8,7 +8,7 @@ on:
     types:
       - released
   schedule:
-     - cron: "0 0 * * *"
+     - cron: "0 2 * * *"
 
 jobs:
   build-aria2c:
